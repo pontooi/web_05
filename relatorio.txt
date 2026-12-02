@@ -1,0 +1,47 @@
+====================================================
+RELATÓRIO OFICIAL: DESAFIO TEMA 05 (20 QUESTÕES)
+Data: 02/12/2026, 16:11:17
+Acertos: 18 | Erros: 2 | Em branco: 0
+Aproveitamento: 90% • Pontuação: 3080 pts
+----------------------------------------------------
+Q01: [ACERTO] — 1. Múltipla Escolha
+      Resposta dada: Garante que materiais visuais e auditivos atinjam os objetivos de comunicação, atendam às preferências do público e maximizem o retorno sobre o invest
+Q02: [ACERTO] — 2. V/F
+      Resposta dada: Verdadeiro
+Q03: [ACERTO] — 3. Ordenação
+      Resposta dada: 1. Planejamento, roteiro e definição de locação e elenco (Pré-Produção) → 2. Gravação de cenas com áudio de qualidade e enquadramento adequado → 3. Se
+Q04: [ACERTO] — 4. Múltipla Escolha
+      Resposta dada: Apresentar informações de maneira visualmente clara, concisa e atraente, transformando dados densos em gráficos e ilustrações fáceis de entender.
+Q05: [ERRO] — 5. Múltiplas Respostas
+      Resposta dada: Roteiro estruturado com pontos-chave e perguntas | Edição para remover ruídos e ajustar níveis de volume | Trilha e efeitos sonoros que criem atmosfer
+Q06: [ACERTO] — 6. V/F
+      Resposta dada: Verdadeiro
+Q07: [ACERTO] — 7. Múltipla Escolha
+      Resposta dada: Garantem que o conteúdo alcance e beneficie todas as pessoas, incluindo deficiências visuais e auditivas, cumprindo obrigações éticas, legais e amplia
+Q08: [ACERTO] — 8. Múltiplas Respostas
+      Resposta dada: Segmentação clara de público e adaptação das táticas aos interesses | Calendário editorial organizando frequência e timing das postagens | Interação a
+Q09: [ERRO] — 9. Associação
+      Resposta dada: Todos os 4 pares corretos — 4 erro(s)
+Q10: [ACERTO] — 10. Múltipla Escolha
+      Resposta dada: Permitem criar experiências imersivas e hiperpersonalizadas, exigindo flexibilidade estratégica e experimentação criativa.
+Q11: [ACERTO] — 11. Resposta Digitada
+      Resposta dada: WCAG
+Q12: [ACERTO] — 12. Resposta Numérica
+      Resposta dada: 3
+Q13: [ACERTO] — 13. Classificação
+      Resposta dada: "Escrita de roteiro e desenho d..." → Pré-Produção ✓ | "Seleção de locações, figurino ..." → Pré-Produção ✓ | "Correção de cores e gradação v..." → Pó
+Q14: [ACERTO] — 14. Hotspot
+      Resposta dada: Antagonista
+Q15: [ACERTO] — 15. Caça ao Erro
+      Resposta dada: Linha 3: "Veicular vídeos informativos exclusivamente com áudio, sem l..."
+Q16: [ACERTO] — 16. Completar Lacuna
+      Resposta dada: contraste
+Q17: [ACERTO] — 17. Associação
+      Resposta dada: Todos os 4 pares corretos
+Q18: [ACERTO] — 18. Classificação
+      Resposta dada: "Episódio de podcast de entrevi..." → Áudio ✓ | "Trilha musical com narração e ..." → Áudio ✓ | "Infográfico em imagem PNG de a..." → Visual Estático 
+Q19: [ACERTO] — 19. Caça ao Erro
+      Resposta dada: Linha 2: "Gravar com ganho no limite máximo para distorcer a voz, corr..."
+Q20: [ACERTO] — 20. Múltipla Escolha
+      Resposta dada: Definir metas claras, mapear personas e planejar a jornada do cliente antes de escolher formatos e produzir conteúdos.
+====================================================
